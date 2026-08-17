@@ -37,6 +37,14 @@ la instalacion de Python natural
 > si van a usar el venv para trabajar aqui les recomiendo hacerlo en la rais de todo
 > para evitar hacer un venv para cada clase
 
+>[!WARNING]
+> EN LOS ARCHIVOS .ipynb ES NECESARIO UNA CONFIGURACION EXTRA
+> VSCODE OFRECE AUTOMATICAMENTE LAS EXTENCIONES FALTANTES EN EL VENV EN CASO DE REQUERIRLAS
+> por lo principal es necesario la libreria 
+> ```ipykernel```
+> hasta ahora dentro del ```requirements.txt``` estan todas las librerias que e utilizado hasta ahora y que hacen funcionar
+> las cosas en este repo
+
 ## Requisitos de librerias
 
 `requirements.txt` contiene las librerias necesarias para las tareas.
